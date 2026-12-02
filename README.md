@@ -1,4 +1,4 @@
-# Proyek 26.20 – Seleksi Fitur Audio untuk Klasifikasi Perintah Embedded
+# Seleksi Fitur Audio untuk Klasifikasi Perintah Embedded
 
 Dashboard Streamlit: MFCC + korelasi/importance (F-score) + SVM.
 
