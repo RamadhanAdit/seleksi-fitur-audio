@@ -1,0 +1,8 @@
+# Tema tampilan "Kartu lembut - gelap" (hanya warna, tidak memengaruhi perhitungan)
+# Versi terang tersimpan di config_tema_terang.toml
+[theme]
+base = "dark"
+primaryColor = "#4c8dff"
+backgroundColor = "#0f1420"
+secondaryBackgroundColor = "#182033"
+textColor = "#e6e9ef"
